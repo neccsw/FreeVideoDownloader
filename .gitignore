@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+venv/
+.venv/
+
+# System metadata files
+.ds_store
+.DS_Store
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+
+# Libraries
+.gradio
+
+# uv files
+.python-version
+
+# Local downloads
+downloads/
+
+# env
+.env
+.cache
